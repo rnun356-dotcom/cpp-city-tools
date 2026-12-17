@@ -1,0 +1,7 @@
+480 495 6|Buffer: 9 min|0
+480 486 6|No buffer|0
+480 484 6|Short by 2 min|0
+1430 10 5|Invalid input|1
+480 490 5.5|Invalid input|1
+480 495 6 x|Invalid input|1
+|Invalid input|1

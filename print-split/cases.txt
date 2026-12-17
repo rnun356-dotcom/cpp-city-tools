@@ -1,0 +1,6 @@
+1000 3|Base cents: 333 / People adding 1 cent: 1|0
+500 2|Base cents: 250 / People adding 1 cent: 0|0
+10 0|Invalid input|1
+ten 2|Invalid input|1
+1000 3 x|Invalid input|1
+|Invalid input|1

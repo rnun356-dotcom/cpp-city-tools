@@ -1,0 +1,7 @@
+30 6 29 45 23 30 26 41|Longest: 3 / Starts at trip: 3|0
+20 3 19 21 20|Longest: 1 / Starts at trip: 1|0
+20 2 21 25|No trips within budget|0
+20 2 15|Invalid input|1
+20 0|Invalid input|1
+30 6 29 45 23 30 26 41 x|Invalid input|1
+|Invalid input|1
