@@ -22,4 +22,3 @@ Expected output is `Longest: 3 / Starts at trip: 3`. Trips 3 through 5 take 23, 
 
 Run `bash check.sh` in Bash with g++ and standard Unix utilities. Each folder includes its input rules, Windows instructions and test cases. Each row in cases.txt contains input, expected output and exit status separated by vertical bars.
 
-These are AI-assisted learning projects. All examples use fictional data.
